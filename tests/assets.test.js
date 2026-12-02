@@ -47,6 +47,7 @@ test("local files referenced by the HTML, CSS, and manifest exist", () => {
     );
   }
   for (const name of readdirSync(resolve(root, "styles"))) {
+    if (!name.endsWith(".css")) continue;
     const path = resolve(root, "styles", name);
     for (const [, url] of read(`styles/${name}`).matchAll(
       /url\(["']?([^)"'\s]+)["']?\)/g,
@@ -107,6 +108,8 @@ test("asset names are lowercase kebab-case with no case-only clashes", () => {
   const seen = new Set();
   (function check(directory) {
     for (const entry of readdirSync(directory, { withFileTypes: true })) {
+      // Hidden system files such as macOS .DS_Store are not project assets
+      if (entry.name.startsWith(".")) continue;
       const path = resolve(directory, entry.name);
       assert.ok(!seen.has(path.toLowerCase()), `case-only clash: ${path}`);
       seen.add(path.toLowerCase());
