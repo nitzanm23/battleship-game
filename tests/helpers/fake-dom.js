@@ -1,5 +1,5 @@
 /**
- * Battleship Game tests: a small simulated browser.
+ * Battleship Game: a small simulated browser for tests.
  *
  * Builds one fake element for every id in index.html, the setup form's fields, and a controllable
  * clock, timers, Audio, and storage, so the real game modules can run in Node. It checks behavior,

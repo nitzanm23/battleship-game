@@ -1,3 +1,9 @@
+/**
+ * Battleship Game: startup tests.
+ *
+ * Restoring the saved setup, starting a battle from the form, and the result dialog's Escape key.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { installFakeDom, freshImport } from "./helpers/fake-dom.js";

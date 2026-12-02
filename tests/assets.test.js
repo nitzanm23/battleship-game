@@ -1,3 +1,10 @@
+/**
+ * Battleship Game: asset tests.
+ *
+ * Static checks with no browser: ids and ARIA references, local files, sounds, icons, file names,
+ * README links, and module imports.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync, readdirSync } from "node:fs";

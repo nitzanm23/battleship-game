@@ -1,3 +1,10 @@
+/**
+ * Battleship Game: engine tests.
+ *
+ * Setup validation, fleet placement, shots, sinking, remaining ships, and the computer's
+ * targeting.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
@@ -17,6 +24,7 @@ function random(seed = 1) {
     return seed / 2 ** 32;
   };
 }
+
 const standard = { 2: 1, 3: 2, 4: 1, 5: 1 };
 function assertLayout(fleet, size, lengths) {
   assert.ok(fleet);

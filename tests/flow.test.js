@@ -1,3 +1,10 @@
+/**
+ * Battleship Game: game flow tests.
+ *
+ * Full battles in a fake DOM: turns, hits and sinks, repeated shots, accuracy, the computer's win,
+ * and pause.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { installFakeDom, freshImport } from "./helpers/fake-dom.js";

@@ -1,3 +1,9 @@
+/**
+ * Battleship Game: storage tests.
+ *
+ * Defaults, the saved setup, switches and record, tampered data, and a storage that throws.
+ */
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createStore } from "../scripts/storage.js";
