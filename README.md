@@ -141,6 +141,7 @@ The flow tests run the real `game.js` against a small fake DOM, a controllable c
 battleship-game/
 ├── index.html
 ├── manifest.webmanifest  # home screen name, colors, and icons (install as an app)
+├── sitemap.xml           # page list for search engines, linked from the root robots.txt
 ├── package.json          # "npm test" script and Node version; no dependencies
 ├── assets/
 │   ├── audio/            # background music and six original sound effects

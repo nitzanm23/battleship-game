@@ -70,7 +70,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir _site
-          cp -r index.html manifest.webmanifest assets scripts styles vendor _site/
+          cp -r index.html manifest.webmanifest sitemap.xml assets scripts styles vendor _site/
           touch _site/.nojekyll
 
       - name: Configure GitHub Pages
