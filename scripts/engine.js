@@ -190,10 +190,12 @@ export function shoot(fleet, index) {
   return { status: "hit", index };
 }
 
+/** True once every square of the ship has been hit. */
 export function isSunk(ship) {
   return ship.hits.size === ship.cells.length;
 }
 
+/** True once every ship of the fleet is sunk (the battle is won). */
 export function allSunk(fleet) {
   return fleet.ships.length > 0 && fleet.ships.every(isSunk);
 }

@@ -517,6 +517,7 @@ function renderPauseButton() {
   setIcon(dom.pauseIcon, paused ? "play" : "pause");
 }
 
+/** Pauses or resumes the battle. The computer's remaining thinking time is kept for the resume. */
 export function togglePause() {
   if (!match?.active) return;
   paused = !paused;
@@ -541,6 +542,7 @@ export function showBoard(view) {
   dom.gameScreen.dataset.view = view === "own" ? "own" : "enemy";
 }
 
+/** Switches the background music on or off and remembers the choice. */
 export function toggleMusic() {
   const on = !audio.isMusicOn();
   audio.setMusic(on);
@@ -548,6 +550,7 @@ export function toggleMusic() {
   store.update({ music: on });
 }
 
+/** Switches the sound effects on or off and remembers the choice. */
 export function toggleEffects() {
   const on = !audio.isEffectsOn();
   audio.setEffects(on);
