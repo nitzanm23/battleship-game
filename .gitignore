@@ -1,22 +1,25 @@
 # Operating system files
 .DS_Store
 ._*
+__MACOSX/
 Thumbs.db
 desktop.ini
 
-# Local editor settings
+# Editor settings
 .vscode/
 .idea/
 *.swp
-*.swo
 *~
 
-# Local-only files
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.lighthouseci/
+
+# Local environment, logs, and temporary files
 .env
 .env.*
+!.env.example
 *.log
 *.tmp
-*.bak
-
-# Dependencies (none are needed today; this keeps any future install out of Git)
-node_modules/
