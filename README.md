@@ -166,7 +166,7 @@ battleship-game/
 │   └── make-sfx.py       # generates the sound effects
 ├── vendor/               # self-hosted font and license files
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
 ```
 
 ---
@@ -193,7 +193,7 @@ npm test
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): the test suite, `html-validate`, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the files the browser needs (no tests, tools, or docs).
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): the test suite, `html-validate`, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the files the browser needs (no tests, tools, or docs). Dependabot opens one grouped update a month for the workflow's actions.
 
 ---
 
