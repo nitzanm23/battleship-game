@@ -56,6 +56,11 @@ img {
   height: auto;
 }
 
+/* Reserve a lazy image's space from its width and height before it loads, so nothing jumps. */
+img[loading="lazy"][width][height] {
+  aspect-ratio: attr(width type(<number>)) / attr(height type(<number>));
+}
+
 /* ========== TABLES ========== */
 table {
   border-collapse: separate;
