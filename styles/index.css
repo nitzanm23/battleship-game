@@ -3,7 +3,7 @@
  *
  * Mobile first: one board at a time with a switch between the enemy's waters and your fleet.
  * From 900px both boards sit side by side. Board squares size themselves to the space available
- * (container query units) and never shrink below a comfortable tap target; a very large board
+ * (container query units) and never shrink below a comfortable tap target. A very large board
  * scrolls sideways inside its panel instead of widening the page.
  */
 
@@ -271,7 +271,7 @@ html.is-loaded .setup-screen__card {
   font-size: 20px;
 }
 
-/* Radio choices as pills; the input stays in the page for keyboards and screen readers. */
+/* Radio choices as pills. The input stays in the page for keyboards and screen readers. */
 .choice-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

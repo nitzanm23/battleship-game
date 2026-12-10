@@ -3,7 +3,7 @@
  *
  * The controller owns every Audio element and the player's on/off choices, while the game only
  * reports whether a match is running or paused. Music plays when it is switched on and a match is
- * active and not paused; the track keeps its position across pauses.
+ * active and not paused. The track keeps its position across pauses.
  */
 
 const AUDIO_PATH = "./assets/audio";

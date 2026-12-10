@@ -7,7 +7,7 @@
  */
 
 /* ========== BACKGROUNDS ========== */
-/* The illustrated opening artwork shows behind the logo; the game background replaces it after. */
+/* The illustrated opening artwork shows behind the logo. The game background replaces it after. */
 body {
   background: url("../assets/images/game-background.webp") center / cover fixed
     no-repeat;
@@ -97,7 +97,7 @@ html.is-loading .footer {
 
   /*
    * reset.css shortens every animation to 0.01ms for reduced motion, which would fire
-   * the failsafes instantly. Restore their timing; they are timers, not motion.
+   * the failsafes instantly. Restore their timing. They are timers, not motion.
    */
   html.is-loading .page-loader,
   html.is-loading .site-header,

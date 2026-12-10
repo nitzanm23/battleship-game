@@ -50,7 +50,7 @@ export function validateSetup(size, counts) {
 
 // --- Board helpers ---
 /**
- * Returns a shuffled copy of the given values (Fisher–Yates).
+ * Returns a shuffled copy of the given values (Fisher-Yates).
  * @param {() => number} random - returns a number in [0, 1), like Math.random
  */
 export function shuffle(values, random = Math.random) {
@@ -88,7 +88,7 @@ export function neighbors(index, size, diagonal = false) {
 /**
  * Places a whole fleet by randomized backtracking, longest ships first.
  * The search is capped by `budget` attempts, so an impossible fleet fails fast instead of
- * freezing the page. Returns null in that case; a partial fleet is never returned.
+ * freezing the page. Returns null in that case. A partial fleet is never returned.
  * @param {number} size
  * @param {number[]} lengths - one entry per ship
  * @param {() => number} [random]

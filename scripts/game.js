@@ -138,7 +138,7 @@ function accuracy(fleet) {
 // --- Boards ---
 /**
  * Builds a board as a table with lettered columns and numbered rows.
- * The enemy board's squares are buttons; the player's own board is read-only.
+ * The enemy board's squares are buttons. The player's own board is read-only.
  * @returns {Map<number, HTMLElement>} index → square
  */
 function renderBoard(table, fleet, { own }) {
@@ -219,7 +219,7 @@ function drawShip(squares, ship, className) {
   return cells;
 }
 
-/** Updates shot marks on a board; `lastShot` gets a ring so each turn's shot is easy to find. */
+/** Updates shot marks on a board. `lastShot` gets a ring so each turn's shot is easy to find. */
 function updateBoard(table, squares, fleet, lastShot, { own }) {
   const sunk = new Set(
     fleet.ships.filter(isSunk).flatMap((ship) => ship.cells),

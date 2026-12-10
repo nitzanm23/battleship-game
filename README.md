@@ -38,7 +38,7 @@
 
 It has no framework and no build step. The rules and the computer's strategies live in a pure JavaScript module with no DOM, which lets a suite of 65 automated tests check fleet placement, every opponent level, and complete scripted battles in Node.
 
-> **Scope:** A single-player game that runs entirely in the browser. There are no accounts or online play; your last setup and your win/loss record are saved on your own device.
+> **Scope:** A single-player game that runs entirely in the browser. There are no accounts or online play. Your last setup and your win/loss record are saved on your own device.
 
 ---
 
@@ -119,7 +119,7 @@ npm test
 | `tests/startup.test.js` | Filling the form from saved data, submitting it, board switching, Escape on the result dialog                               |
 | `tests/assets.test.js`  | Unique ids, ARIA references, every file, sound, and icon the code uses, README links                                        |
 
-The flow tests run the real `game.js` against a small fake DOM, a controllable clock, and a fake `Audio` (`tests/helpers/fake-dom.js`), so a full battle plays out in milliseconds. They check behavior, not layout; the layout was checked in Chrome from 360px to 1440px, with axe-core and Lighthouse.
+The flow tests run the real `game.js` against a small fake DOM, a controllable clock, and a fake `Audio` (`tests/helpers/fake-dom.js`), so a full battle plays out in milliseconds. They check behavior, not layout. The layout was checked in Chrome from 360px to 1440px, with axe-core and Lighthouse.
 
 ---
 

@@ -74,7 +74,7 @@ export function createStore(storage = defaultStorage()) {
     try {
       storage?.setItem(CONFIG.STORAGE_KEY, JSON.stringify(data));
     } catch {
-      // Saving is a convenience; the game works without it.
+      // Saving is a convenience. The game works without it.
     }
   }
 

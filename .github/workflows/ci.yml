@@ -93,7 +93,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    # One deployment at a time; a deployment that has started is never cancelled.
+    # One deployment at a time. A deployment that has started is never cancelled.
     concurrency:
       group: pages
       cancel-in-progress: false
